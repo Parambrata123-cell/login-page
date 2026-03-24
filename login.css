@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-image: url(img.avif);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.login{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: 0 0 0 0.2;
+}
+.login-box{
+    position: relative;
+    width: 450px;
+    backdrop-filter: blur(25px);
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 7.5em 2.5em 4em 2.5em;
+}
+.header{
+    position: absolute;
+    top: 0;
+    left: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(205, 201, 201);
+    width: 100px;
+    height: 60px;
+    border-radius: 0 0 20px 20px;
+}
+.input-box{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+.input-field{
+    width: 100%;
+    height: 40px;
+    font-size: 16px;
+    border-radius: 30px;
+    background: transparent;
+    border-color: rgb(205, 201, 201) ;
+    outline: none;
+}
+#user{
+    margin-bottom: 10px;
+}
+.label{
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    transition: .2s;
+}
+.input-submit{
+    border-radius: 30px;
+    height: 40px;
+}
+/* floating effect*/
+.input-field:focus ~ .label,
+.input-field:valid ~ .label {
+    top: -8px;
+    font-size: 15px;
+    background: white; /* or match your box color */
+    color: black;
+    border-radius: 28px;
+    border-width: 1.5rem;
+}
